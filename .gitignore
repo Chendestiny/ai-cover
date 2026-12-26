@@ -1,0 +1,69 @@
+# ============================================================================
+# ai-cover：公开仓库只放文档与演示用的小音频；第三方源码、虚拟环境、模型权重、
+# 大体积音频（完整原曲、歌包、官方伴奏等）与运行产物都只在本地，不入库。
+# ============================================================================
+
+# ---- 第三方仓库 / 独立环境 / 临时目录 ----
+SeedVC/
+tmp/
+.venv/
+.venv-dml/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# ---- 模型权重 / 压缩包 ----
+*.pth
+*.ckpt
+*.pth.tar
+*.safetensors
+*.onnx
+*.bin
+*.zip
+*.tar.gz
+*.7z
+
+# ---- 运行日志 / 临时文件 ----
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ---- 本地音频素材（cover/ 整体只留本地，不入库） ----
+cover/
+
+# ---- 临时交接文档（读完即删，不入库） ----
+HANDOFF-TO-OTHER-AGENT.md
+
+# ---- SSH 密钥 / 云账号凭据（绝不入库） ----
+# 私钥、公钥副本、known_hosts、ssh config、密码 / token / 凭据类文件一律不进版本库；
+# 需要写进文档时只用占位符（<token>、<port>），真实值只留在本机 ~/.ssh 与云控制台。
+*.pem
+*.key
+*.ppk
+*.p12
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.pub
+known_hosts*
+.ssh/
+ssh_config
+ssh_config.*
+*secret*
+*credential*
+token*.json
+token*.txt
+.env
+.env.*
+*.token
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+.cursor/
