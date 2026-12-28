@@ -4,7 +4,9 @@
 # ============================================================================
 
 # ---- 第三方仓库 / 独立环境 / 临时目录 ----
-SeedVC/
+# SeedVC/ 只入库占位说明 README.md；上游 clone、模型、venv 都不入库
+SeedVC/*
+!SeedVC/README.md
 tmp/
 .venv/
 .venv-dml/
@@ -31,8 +33,14 @@ __pycache__/
 *.bak
 *.swp
 
-# ---- 本地音频素材（cover/ 整体只留本地，不入库） ----
-cover/
+# ---- 本地音频素材（cover/ 下全部只留本地；仅 .gitkeep 占位入库） ----
+cover/*
+!cover/.gitkeep
+
+# ---- audio-separator 残留临时产物（根目录、无扩展名、大体积，不入库） ----
+/tmp*
+/r_??????
+/r6bbh509
 
 # ---- 临时交接文档（读完即删，不入库） ----
 HANDOFF-TO-OTHER-AGENT.md
